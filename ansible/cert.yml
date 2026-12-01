@@ -1,0 +1,11 @@
+---
+- name: Set up certificate update cron job
+  hosts: localserver
+  become: true
+  vars_files:
+    - vault/production.yml
+  tasks:
+    - name: Install cert role (local servers only)
+      include_role:
+        name: cert
+      when: not (INETHI_ONLINE | bool)
