@@ -6,6 +6,12 @@ The **iNethi Platform** is a comprehensive, self-hosted solution for creating of
 
 ### What It Provides
 
+- **Cellular Core**: Open5GS open-source software implementation of the 5G Core (5GC) and 4G Evolved Packet Core (EPC)
+- **Cellular Base Station**:  srsRAN for eNodeB (base station) application with ZeroMQ support together with UE for testing Cellular Core
+- **Cellular UE**: srsRAN UE for testing Base Station and Cellular Core
+- **Cellular NMS**: Openg5GS NMS for managing and monitoring the Cellular network
+- **NAS for Cellular Core**: *iNethi Toolkit NAS* with RADIUS based AAA (Authentication, Authorization, and Accounting) on Cellular Core.
+- **Mobile App**: *iNethi Toolkit App* with multiple payment gateway integrations for monetizing Internet access. 
 - **Media Services**: Jellyfin for movies, music, and photos
 - **File Sharing**: Nextcloud for file storage and collaboration
 - **Learning**: Moodle for educational content and courses
@@ -15,6 +21,7 @@ The **iNethi Platform** is a comprehensive, self-hosted solution for creating of
 - **Offline Content**: Kiwix for offline Wikipedia and educational resources
 - **Internet Radio**: Azuracast for broadcasting
 - **Reverse Proxy**: Traefik for SSL termination and service routing
+
 
 ### Key Features
 
@@ -31,8 +38,8 @@ The **iNethi Platform** is a comprehensive, self-hosted solution for creating of
 Run the following and follow the prompts on-screen:
 
 ```
-git clone https://github.com/iNethi/inethi.git
-cd inethi
+git clone https://github.com/iNethi/iNethi-toolkit-installer.git
+cd iNethi-toolkit-installer
 ./pre-installation.sh
 source venv/bin/activate
 python3 main.py
