@@ -16,3 +16,6 @@ The following services are available through the `main.py` script:
 8. Radiusdesk - available at https://radiusdesk.inethilocal.net
 9. The iNethi splash screen - available at https://splash.inethilocal.net
 10. WordPress available at https://wordpress.inethilocal.net
+11. Open5GS with iNethi Toolkit NAS
+12. Open5GS NMS - available at https://nms.inethilocal.net
+13. srsRAN
