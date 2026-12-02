@@ -78,8 +78,8 @@ python3 main.py
 1. **Clone the repository**:
 
    ```bash
-   git clone https://github.com/iNethi/inethi.git
-   cd inethi
+   git clone https://github.com/iNethi/iNethi-toolkit-installer.git
+   cd iNethi-toolkit-installer
    ```
 
 2. **Run pre-installation**:
@@ -264,3 +264,6 @@ These ports must be reachable from the LAN for Traefik to function correctly.
 ## Documentation
 
 - **[Services Overview](SERVICES.md)** - Information about available services
+- **[iNethi Technical Documentation](iNethi_Technical_Documentation.pdf)** - High level technical documentation
+- **[SIM and eSIM Provisioning Guide](SIM_and_eSIM_Provisioning_Guide_formatted.pdf)** - Practical information for SIM provisioning
+- **[Wiki](https://github.com/iNethi/iNethi-toolkit-installer/wiki)** - Hands-on HOWTO pages
