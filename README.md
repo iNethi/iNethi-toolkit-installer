@@ -11,7 +11,7 @@ The **iNethi Community-Owned Cellular and WiFi Toolkit** is a comprehensive, sel
 - **Cellular UE**: srsRAN UE for testing Base Station and Cellular Core
 - **Cellular NMS**: Openg5GS NMS for managing and monitoring the Cellular network
 - **NAS for Cellular Core**: *iNethi Toolkit NAS* with RADIUS based AAA (Authentication, Authorization, and Accounting) on Cellular Core.
-- **Mobile App**: *iNethi Toolkit App* with multiple payment gateway integrations for monetizing Internet access. 
+- **Mobile App**: [*iNethi Toolkit App*](https://github.com/iNethi/iNethi-toolkit-app) with multiple payment gateway integrations for monetizing Internet access. 
 - **Media Services**: Jellyfin for movies, music, and photos
 - **File Sharing**: Nextcloud for file storage and collaboration
 - **Learning**: Moodle for educational content and courses
