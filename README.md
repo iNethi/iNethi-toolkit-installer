@@ -1,8 +1,8 @@
-# iNethi Platform Builder
+# iNethi Community-Owned Cellular and WiFi Toolkit Installer
 
 ## Overview
 
-The **iNethi Platform** is a comprehensive, self-hosted solution for creating offline digital communities and local networks. It provides a complete ecosystem of services that can be deployed on a single Ubuntu server and accessed over a Local Area Network (LAN).
+The **iNethi Community-Owned Cellular and WiFi Toolkit** is a comprehensive, self-hosted solution for creating offline digital communities and local networks. It provides a complete ecosystem of services that can be deployed on a single Ubuntu server and accessed over a Local Area Network (LAN). Have a look at the [Wiki](https://github.com/iNethi/iNethi-toolkit-installer/wiki) for extensive documention on the setup and [iNethi Technical Documentation](iNethi_Technical_Documentation.pdf) for details on the architecture and technical details on the components that make up the toolkit.
 
 ### What It Provides
 
@@ -29,7 +29,7 @@ The **iNethi Platform** is a comprehensive, self-hosted solution for creating of
 - **Docker-Based**: Containerized services for easy deployment and management
 - **Centralized Management**: Single interface for all services
 - **Production-Ready**: Secure, scalable, and maintainable
-- **Community-Focused**: Designed for schools, libraries, community centers, and remote areas
+- **Community-Focused**: Designed for community-networks, Small ISPs, schools, libraries, and community centers
 
 ## Setup
 
